@@ -1,2 +1,22 @@
 # lockfile
-Scan package-lock.json, go.sum, requirements.txt, Cargo.lock for known CVEs. Faster than npm audit, works across all ecosystems. Outputs SARIF for GitHub integration. Zero dependencies, single binary.
+
+Dependency vulnerability scanner. Scans package-lock.json, go.sum, requirements.txt for known CVEs.
+
+## Install
+
+```bash
+go install github.com/openkickstartai/lockfile@latest
+```
+
+## Usage
+
+```bash
+lockfile scan ./
+lockfile scan --format sarif > results.sarif
+```
+
+## Testing
+
+```bash
+go test ./...
+```
