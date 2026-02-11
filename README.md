@@ -2,21 +2,23 @@
 
 Dependency vulnerability scanner. Scans package-lock.json, go.sum, requirements.txt for known CVEs.
 
-## Install
+## Install from source
 
 ```bash
-go install github.com/openkickstartai/lockfile@latest
+git clone https://github.com/openkickstartai/lockfile.git
+cd lockfile
+go build -o lockfile .
 ```
 
 ## Usage
 
 ```bash
-lockfile scan ./
-lockfile scan --format sarif > results.sarif
+./lockfile scan .
+./lockfile scan --format sarif > results.sarif
 ```
 
 ## Testing
 
 ```bash
-go test ./...
+go test -v ./...
 ```
